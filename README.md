@@ -10,7 +10,10 @@ A modern and aesthetic Flutter application built as an internship assignment. Th
 ## 📸 Demo & Screenshots
 
 A quick look at the fluid UI and dynamic components in action.
-![](D:\android studio projects\food\assets\ss1.jpg)  ![](D:\android studio projects\food\assets\ss2.jpg)  ![](D:\android studio projects\food\assets\ss3.jpg)  ![](D:\android studio projects\food\assets\ss4.jpg)
+![Screenshot 1](assets/ss1.jpg)
+![Screenshot 2](assets/ss2.jpg)
+![Screenshot 3](assets/ss3.jpg)
+![Screenshot 4](assets/ss4.jpg)
 
 
 ## ✨ Key Features
